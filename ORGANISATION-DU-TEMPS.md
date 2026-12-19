@@ -28,6 +28,14 @@ L’idée de Fab est de donner au loisir et à la capitalisation une place compa
 - **Temps rendu possible :** à part du don de temps décisionnaire, le groupe peut aussi se répartir les tâches de la personne mandatée pour qu’elle dispose réellement du créneau.
 - **Temps utilisé :** le temps effectivement passé. Une heure de présence compte comme une heure, quel que soit le rythme de la personne. On suit à part ce qui a été fait ou reste à faire : une durée n’est pas une note de rendement.
 
+## Comment le don de temps change deux journées
+
+- **Une place initiale pour décider.** Chaque personne a une part de décision qu’elle peut utiliser elle-même si elle souhaite participer à la discussion. Sa durée reste à fixer : par exemple dix, quinze ou trente minutes, voire une heure. Elle est prise dans le temps effectivement disponible.
+- **Chez la personne qui offre.** Si elle confie son créneau de décision à quelqu’un, ce créneau devient libre dans sa propre journée. Elle peut le consacrer au loisir, à la capitalisation, à l’entraide ou à un autre usage choisi.
+- **Chez la personne mandatée.** Les dons s’additionnent. Elle peut recevoir l’équivalent de 24 heures de temps offert, voire davantage. Ce total exprime le temps que les autres veulent lui confier ; il ne rallonge pas sa journée. La quantité réellement utilisable dépend de son temps disponible. Comment traiter un excédent reste à décider.
+
+Les quatre briques communautaires sont **l’entraide non décisionnaire, le travail physique d’intérêt commun, le temps décisionnaire et le temps administratif**. Le loisir, la famille, le temps personnel et la capitalisation gardent leurs propres compartiments.
+
 ## Compenser et réactualiser
 
 Si plusieurs personnes offrent ensemble deux heures de leur temps de décision à quelqu’un pour représenter le lieu, il faut aussi rendre ces heures possibles dans sa journée : une tâche peut être reprise par quelqu’un d’autre, partagée ou remise à plus tard. Il n’y a pas de raison de transformer l’écart en dette personnelle. La question est : **qui fait quoi, et qu’est-ce qui attend ?**
