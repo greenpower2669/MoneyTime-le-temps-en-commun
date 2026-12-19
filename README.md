@@ -25,3 +25,5 @@ Lancer plusieurs villes à conditions de départ comparables, avec et sans sanct
 1. Relire et préciser la philosophie fondatrice.
 2. Écrire les règles du monde et quelques fiches de personnages, comme avant un roman.
 3. Envisager un prototype en texte, autonome, puis le tester avec deux autres personnes. La production du jeu reste une décision pour plus tard.
+
+Les [premières fiches et expériences](CONCEPTION.md) sont dans le carnet de conception.
