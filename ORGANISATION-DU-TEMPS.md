@@ -1,16 +1,25 @@
 # Organiser le temps au sanctuaire
 
-**Premier jet à retravailler ensemble.** Le principe posé par Fab : le temps sert à faire vivre le lieu et à donner des moyens aux décisions communes. Les catégories et le rythme de révision ci-dessous sont une proposition de départ, pas une reconstitution des notes d’origine.
+**Premier jet à retravailler ensemble.** Le point de départ de Fab est la journée entière : y faire tenir les besoins vitaux, la vie communautaire et la vie individuelle. Partager certaines tâches peut libérer du temps pour les autres besoins.
 
-## Les cinq temps proposés
+## La base de calcul : dix heures comme repère
 
-1. **Temps matériel.** Cuisiner, ranger, entretenir, réparer, approvisionner le lieu.
-2. **Temps de soin et d’entraide.** Écouter, accompagner, aider une personne dans sa vie quotidienne. Une présence utile compte même quand elle ne produit aucun objet.
-3. **Temps administratif.** Tenir les comptes, préparer les dossiers, organiser les réservations et les démarches du lieu. Préparer un dossier est une tâche administrative ; décider de la priorité qui lui est donnée relève du temps politique.
-4. **Temps politique.** Discuter et décider ensemble, ou remplir une mission confiée par les autres. Une délégation précise à quoi elle sert, combien de temps le groupe lui accorde et quand on en reparle. Représenter le sanctuaire à l’extérieur relève de ce temps.
-5. **Temps d’activité personnelle et d’échanges extérieurs.** Travailler, tenir un atelier, vendre une prestation ou développer des liens avec l’extérieur. Chacun peut gagner de l’argent. Les dépenses communes à régler dehors passent par une caisse distincte, dont les contributions restent à définir.
+D’abord, réserver le vital : dormir, manger et les soins essentiels. Ensuite, répartir le temps restant par **tantièmes**, c’est-à-dire en parts du temps disponible. Fab propose **dix heures de référence**, qu’on peut représenter par dix parts de 10 %. Une personne qui dispose réellement de six heures peut lire les mêmes proportions sur ces six heures. Le repère sert à comparer des répartitions ; il ne fixe ni une durée de travail ni une contribution identique pour tout le monde.
 
-**À part :** le sommeil, le repos, les soins pour soi et la vie privée font partie de la journée. Ils servent à évaluer le temps réellement disponible, pas à alimenter un compte commun.
+## Premiers compartiments
+
+| Famille | Compartiment | Ce qui peut se partager |
+|---|---|---|
+| Vital, réservé avant la répartition | Sommeil, repas, soins essentiels | On peut mutualiser certaines tâches, par exemple préparer un repas ; le temps de manger ou de dormir reste à chacun. |
+| Communautaire | Travail physique d’intérêt commun : entretien, logistique, cuisine collective | Une personne peut reprendre une tâche prévue par une autre, avec leur accord. |
+| Communautaire | Entraide : écoute, accompagnement, coups de main, garde convenue | La garde peut se partager ; le temps et les liens familiaux restent à chacun. |
+| Communautaire | Administration commune | On peut se répartir les démarches, l’organisation et les comptes. |
+| Communautaire | Décisions et missions politiques, dans le lieu ou vers l’extérieur | Le groupe peut accorder du temps à une mission et répartir les tâches laissées libres. |
+| Individuel | Temps personnel et familial | Chacun en dispose ; une aide concrète peut le rendre plus accessible. |
+| Individuel | Temps de loisir | Une place à part entière, même si ce temps ne rapporte pas d’argent. |
+| Individuel | Temps de capitalisation : emploi, atelier ou activité qui rapporte de l’argent | Une place à part entière, distincte du travail communautaire et du loisir. Une activité choisie peut aider à payer ce que le sanctuaire achète à l’extérieur. |
+
+L’idée de Fab est de donner au loisir et à la capitalisation une place comparable dans la répartition de départ, puis de laisser des choix : quelqu’un peut préférer le loisir, une activité rémunérée ou davantage d’entraide. **Les proportions par compartiment et les règles d’échange restent à définir.** Le temps personnel ne devient pas automatiquement une ressource commune.
 
 ## Trois définitions de base
 
@@ -24,4 +33,4 @@ Si le groupe accorde deux heures à quelqu’un pour représenter le lieu, les d
 
 **Proposition pour le premier essai :** à intervalles courts, le groupe compare le temps prévu, le temps utilisé et les besoins restants. Il révise la répartition pour la période suivante. Une maladie, une réparation urgente ou une mission plus longue peut justifier une révision en cours de route. Exemple : une réunion prévue pour deux heures en prend trois ; le groupe décide si l’heure supplémentaire mérite de déplacer une autre tâche.
 
-**À préciser avec Fab :** où placer les tâches qui relèvent de deux temps, qui décide des priorités en cas de manque, comment s’articulent les contributions en argent et en temps, et comment protéger le toit et la voix des personnes dans les périodes où elles contribuent peu. Ces points restent ouverts.
+**À préciser avec Fab :** les parts de départ, la marge de choix entre capitalisation, loisir et entraide, les tâches qui relèvent de deux temps, et comment protéger le toit et la voix de chacun dans les périodes où la disponibilité baisse. Ces points restent ouverts.
