@@ -37,3 +37,5 @@ Chaque fiche garde une mémoire des engagements, des liens et des contraintes. L
 4. Si un résultat surprend, examiner quelles règles et décisions l’ont produit. On apprend d’abord quelque chose sur le modèle. Ensuite, si l’idée prend forme, tester une scène avec deux personnes et leur demander ce qu’elles comprennent différemment après l’avoir vécue.
 
 **Périmètre actuel :** une boussole et des fiches de départ. Le prototype, la production et les choix techniques restent ouverts.
+
+Voir aussi le [premier jet de l’organisation du temps](ORGANISATION-DU-TEMPS.md).
