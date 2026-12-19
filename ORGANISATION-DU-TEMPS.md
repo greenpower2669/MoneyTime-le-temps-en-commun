@@ -12,9 +12,9 @@ D’abord, réserver le vital : dormir, manger et les soins essentiels. Ensuite,
 |---|---|---|
 | Vital, réservé avant la répartition | Sommeil, repas, soins essentiels | On peut mutualiser certaines tâches, par exemple préparer un repas ; le temps de manger ou de dormir reste à chacun. |
 | Communautaire | Travail physique d’intérêt commun : entretien, logistique, cuisine collective | Une personne peut reprendre une tâche prévue par une autre, avec leur accord. |
-| Communautaire | Entraide : écoute, accompagnement, coups de main, garde convenue | La garde peut se partager ; le temps et les liens familiaux restent à chacun. |
+| Communautaire | Intérêt général non décisionnaire : entraide, accompagnement, coups de main, garde convenue | On rend service ou on réalise une tâche commune, sans recevoir de mandat pour décider à la place des autres. |
 | Communautaire | Administration commune | On peut se répartir les démarches, l’organisation et les comptes. |
-| Communautaire | Décisions et missions politiques, dans le lieu ou vers l’extérieur | Le groupe peut accorder du temps à une mission et répartir les tâches laissées libres. |
+| Communautaire | Intérêt général décisionnaire : décisions et missions dans le lieu ou vers l’extérieur | Chacun peut utiliser sa part pour participer. Si quelqu’un décide à la place d’autres personnes, son temps de mandat vient des parts que ces personnes choisissent de lui offrir. |
 | Individuel | Temps personnel et familial | Chacun en dispose ; une aide concrète peut le rendre plus accessible. |
 | Individuel | Temps de loisir | Une place à part entière, même si ce temps ne rapporte pas d’argent. |
 | Individuel | Temps de capitalisation : emploi, atelier ou activité qui rapporte de l’argent | Une place à part entière, distincte du travail communautaire et du loisir. Une activité choisie peut aider à payer ce que le sanctuaire achète à l’extérieur. |
@@ -24,12 +24,13 @@ L’idée de Fab est de donner au loisir et à la capitalisation une place compa
 ## Trois définitions de base
 
 - **Temps disponible :** ce qu’une personne peut réellement proposer pour la période, selon sa situation. Il peut varier d’une semaine à l’autre.
-- **Temps accordé :** du temps que le groupe rend possible pour une mission. Il choisit ce que la personne fera et s’organise pour les tâches qu’elle aurait autrement assurées.
+- **Temps offert :** une personne choisit de confier tout ou partie de son propre temps de décision à quelqu’un d’autre, parce qu’elle préfère lui laisser traiter cette décision. Le temps décisionnaire du mandat vient de ces parts offertes. Par exemple, trois personnes offrent chacune vingt minutes : la personne mandatée reçoit une heure de temps de décision, dans le périmètre confié.
+- **Temps rendu possible :** à part du don de temps décisionnaire, le groupe peut aussi se répartir les tâches de la personne mandatée pour qu’elle dispose réellement du créneau.
 - **Temps utilisé :** le temps effectivement passé. Une heure de présence compte comme une heure, quel que soit le rythme de la personne. On suit à part ce qui a été fait ou reste à faire : une durée n’est pas une note de rendement.
 
 ## Compenser et réactualiser
 
-Si le groupe accorde deux heures à quelqu’un pour représenter le lieu, les deux heures libérées ont un effet concret : une tâche peut être reprise par quelqu’un d’autre, partagée ou remise à plus tard. Il n’y a pas de raison de transformer l’écart en dette personnelle. La question est : **qui fait quoi, et qu’est-ce qui attend ?**
+Si plusieurs personnes offrent ensemble deux heures de leur temps de décision à quelqu’un pour représenter le lieu, il faut aussi rendre ces heures possibles dans sa journée : une tâche peut être reprise par quelqu’un d’autre, partagée ou remise à plus tard. Il n’y a pas de raison de transformer l’écart en dette personnelle. La question est : **qui fait quoi, et qu’est-ce qui attend ?**
 
 **Proposition pour le premier essai :** à intervalles courts, le groupe compare le temps prévu, le temps utilisé et les besoins restants. Il révise la répartition pour la période suivante. Une maladie, une réparation urgente ou une mission plus longue peut justifier une révision en cours de route. Exemple : une réunion prévue pour deux heures en prend trois ; le groupe décide si l’heure supplémentaire mérite de déplacer une autre tâche.
 
